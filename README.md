@@ -1,6 +1,6 @@
 ### Outrun
 
-One OpenAI-compatible API key for 96 AI models: GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, Qwen and MiniMax, plus image, video and speech models. Prepaid, pay as you go, with a published price for every model.
+One OpenAI-compatible API key for 100+ text, image and video models, including GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, Qwen and MiniMax. Prepaid, pay as you go, with a published price for every model. No subscription.
 
 - **Base URL:** `https://api.outrun.to/v1` (OpenAI Chat Completions and Responses, Anthropic Messages, Gemini native)
 - **Works with:** Claude Code, Codex, Gemini CLI, Cline, Roo Code, OpenCode, LiteLLM and any app that lets you set a custom base URL
